@@ -1,0 +1,10 @@
+{
+  "name": "maryam-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Maryam Jabbar's portfolio site with an embedded AI assistant, deployed on Vercel.",
+  "engines": {
+    "node": ">=18"
+  }
+}

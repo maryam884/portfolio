@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Maryam Jabbar — Data Science & AI</title>
+<meta name="description" content="Maryam Jabbar — Data Science undergraduate at NUST. Machine learning, Python, SQL. Ask my AI assistant anything." />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<div class="noise-overlay" aria-hidden="true"></div>
+
+<header class="site-header">
+  <a href="#top" class="logo">maryam<span class="accent">.</span>jabbar</a>
+  <nav class="nav" id="nav">
+    <a href="#about">about</a>
+    <a href="#education">education</a>
+    <a href="#projects">projects</a>
+    <a href="#skills">skills</a>
+    <a href="#contact">contact</a>
+  </nav>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<main id="top">
+
+  <!-- HERO: AI console is the signature element -->
+  <section class="hero">
+    <div class="hero-text">
+      <p class="eyebrow">BS Data Science · NUST · Class of 2028</p>
+      <h1>Maryam Jabbar builds systems that <span class="gradient-text">learn from data.</span></h1>
+      <p class="hero-sub">Machine learning, Python, and SQL — turned into models that actually predict something. Currently looking for internships where I can build real things, not just notebooks.</p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">See my work</a>
+        <a href="#contact" class="btn btn-ghost">Get in touch</a>
+      </div>
+    </div>
+
+    <div class="console" id="console">
+      <div class="console-bar">
+        <div class="console-dots"><span></span><span></span><span></span></div>
+        <span class="console-title">maryam-assistant — ask me anything</span>
+      </div>
+      <div class="console-body" id="consoleBody">
+        <div class="console-line console-bot">
+          <span class="prompt">$</span>
+          <span class="typewriter" id="introLine"></span>
+        </div>
+      </div>
+      <form class="console-input-row" id="chatForm">
+        <span class="prompt">></span>
+        <input
+          type="text"
+          id="chatInput"
+          class="console-input"
+          placeholder="e.g. What ML projects has Maryam built?"
+          autocomplete="off"
+          maxlength="300"
+        />
+        <button type="submit" class="console-send" aria-label="Send">→</button>
+      </form>
+      <div class="console-suggestions" id="consoleSuggestions">
+        <button type="button" data-q="What projects has Maryam worked on?">projects?</button>
+        <button type="button" data-q="What are Maryam's technical skills?">skills?</button>
+        <button type="button" data-q="Is Maryam looking for an internship?">available?</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <p class="section-label">--about</p>
+    <div class="about-grid">
+      <p class="about-text">
+        I'm a Data Science undergraduate at the National University of Sciences and Technology (NUST),
+        interested in artificial intelligence, machine learning, and software development. I like building
+        things that actually run — models that predict, systems that manage real data, tools people can use —
+        rather than stopping at theory. I'm continuously sharpening my programming and analytical skills, and
+        I'm currently looking for internships and real-world projects where I can apply what I know and learn
+        what I don't yet.
+      </p>
+      <div class="about-facts">
+        <div class="fact"><span class="fact-k">based</span><span class="fact-v">Pakistan</span></div>
+        <div class="fact"><span class="fact-k">focus</span><span class="fact-v">ML · Data Science</span></div>
+        <div class="fact"><span class="fact-k">status</span><span class="fact-v">Open to internships</span></div>
+        <div class="fact"><span class="fact-k">grad</span><span class="fact-v">2028</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education" class="section">
+    <p class="section-label">--education</p>
+    <div class="edu-card">
+      <div class="edu-head">
+        <div>
+          <h3>National University of Sciences and Technology (NUST)</h3>
+          <p class="edu-degree">BS Data Science</p>
+        </div>
+        <span class="edu-year">Expected 2028</span>
+      </div>
+      <p class="edu-coursework-label">relevant coursework</p>
+      <div class="tag-row">
+        <span class="tag">--python-programming</span>
+        <span class="tag">--oop-java</span>
+        <span class="tag">--database-systems-sql</span>
+        <span class="tag">--data-structures-algorithms</span>
+        <span class="tag">--machine-learning-fundamentals</span>
+        <span class="tag">--information-security</span>
+        <span class="tag">--calculus</span>
+        <span class="tag">--digital-logic-design</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section">
+    <p class="section-label">--projects</p>
+    <div class="project-grid">
+
+      <article class="project-card">
+        <div class="project-top">
+          <h3>House Price Prediction System</h3>
+          <span class="project-type">regression</span>
+        </div>
+        <p>Built a machine learning model to predict house prices using a Lahore housing dataset.
+          Cleaned and preprocessed the data, engineered features, trained regression models, and evaluated
+          prediction accuracy.</p>
+        <p class="stack">stack: python · pandas · numpy · scikit-learn · matplotlib</p>
+      </article>
+
+      <article class="project-card">
+        <div class="project-top">
+          <h3>Hospital Management System</h3>
+          <span class="project-type">OOP / systems</span>
+        </div>
+        <p>Developed an object-oriented Hospital Management System implementing classes, inheritance,
+          encapsulation, and polymorphism. Manages patient records, appointments, and hospital operations.</p>
+        <p class="stack">stack: java · object-oriented design</p>
+      </article>
+
+      <article class="project-card">
+        <div class="project-top">
+          <h3>Obesity Prediction using Machine Learning</h3>
+          <span class="project-type">classification</span>
+        </div>
+        <p>Built a machine learning model that predicts obesity levels from health and lifestyle data.
+          Performed preprocessing, feature selection, model training, and evaluation.</p>
+        <p class="stack">stack: python · pandas · scikit-learn</p>
+      </article>
+
+      <article class="project-card project-card-agent">
+        <div class="project-top">
+          <h3>This AI Assistant</h3>
+          <span class="project-type">LLM / agent</span>
+        </div>
+        <p>The console at the top of this page. A personal AI agent grounded in my real background, deployed
+          as a serverless function, answering questions about my education, skills, and projects on demand.</p>
+        <p class="stack">stack: javascript · vercel functions · groq / llama</p>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section">
+    <p class="section-label">--skills</p>
+    <div class="skills-grid">
+      <div class="skill-group">
+        <h4>languages</h4>
+        <div class="tag-row">
+          <span class="tag">--python</span>
+          <span class="tag">--sql</span>
+          <span class="tag">--cpp</span>
+          <span class="tag">--java</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h4>machine learning</h4>
+        <div class="tag-row">
+          <span class="tag">--scikit-learn</span>
+          <span class="tag">--preprocessing</span>
+          <span class="tag">--regression</span>
+          <span class="tag">--classification</span>
+          <span class="tag">--feature-engineering</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h4>data science</h4>
+        <div class="tag-row">
+          <span class="tag">--pandas</span>
+          <span class="tag">--numpy</span>
+          <span class="tag">--matplotlib</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h4>databases</h4>
+        <div class="tag-row">
+          <span class="tag">--mysql</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h4>tools</h4>
+        <div class="tag-row">
+          <span class="tag">--git</span>
+          <span class="tag">--github</span>
+          <span class="tag">--vscode</span>
+          <span class="tag">--jupyter</span>
+          <span class="tag">--docker (beginner)</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section contact-section">
+    <p class="section-label">--contact</p>
+    <h2 class="contact-heading">Let's build something.</h2>
+    <p class="contact-sub">Open to Data Science and AI internships. Reach out directly, or ask my assistant above.</p>
+    <div class="contact-links">
+      <a href="mailto:maryamjabbar2020@gmail.com" class="contact-link">
+        <span class="contact-k">email</span>
+        <span class="contact-v">maryamjabbar2020@gmail.com</span>
+      </a>
+      <a href="https://github.com/maryam884" target="_blank" rel="noopener" class="contact-link">
+        <span class="contact-k">github</span>
+        <span class="contact-v">github.com/maryam884</span>
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <p>Built by Maryam Jabbar · <span id="year"></span></p>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
